@@ -185,8 +185,6 @@ kantoPokemon.forEach(pokemon => {
     pokemonImg.alt = pokemon.name;
     pokemonImg.classList.add('pokemon-image');
 
-
-
     // Số lượng đã bắt
     const catchCount = document.createElement('span');
     catchCount.textContent = '2';
@@ -204,5 +202,4 @@ kantoPokemon.forEach(pokemon => {
     // ... (Thêm các ô khác cho các game còn lại)
     pokemonList.appendChild(row);
 });
-
 
